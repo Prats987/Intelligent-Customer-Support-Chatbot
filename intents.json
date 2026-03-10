@@ -1,0 +1,132 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "hey",
+        "good morning",
+        "good afternoon",
+        "good evening",
+        "howdy",
+        "greetings",
+        "hi there",
+        "hello there"
+      ],
+      "responses": [
+        "Hello! Welcome to our customer support. How can I help you today?",
+        "Hi there! Thanks for reaching out. What can I assist you with?",
+        "Hello! I'm here to help. What do you need?"
+      ]
+    },
+    {
+      "tag": "product_inquiry",
+      "patterns": [
+        "what products do you have",
+        "tell me about your products",
+        "product catalog",
+        "what do you sell",
+        "available products",
+        "show me products",
+        "product information",
+        "product details",
+        "what items are available"
+      ],
+      "responses": [
+        "We offer a wide range of products including electronics, clothing, home goods, and more. You can browse our full catalog on our website under the Products section.",
+        "Our product lineup includes electronics, apparel, home & garden items, and accessories. Visit our website to explore the complete collection.",
+        "We have multiple product categories: Electronics, Fashion, Home & Living, and Sports. Would you like details on a specific category?"
+      ]
+    },
+    {
+      "tag": "order_status",
+      "patterns": [
+        "where is my order",
+        "order status",
+        "track my order",
+        "when will my order arrive",
+        "order tracking",
+        "check order status",
+        "my order has not arrived",
+        "order delivery",
+        "when is my package coming"
+      ],
+      "responses": [
+        "To check your order status, please provide your order number. You can find it in your confirmation email. I'll look it up for you.",
+        "I can help you track your order! Please share your order ID and I'll provide the current status and estimated delivery date.",
+        "Enter your order number in the Track Order section on our website, or share it with me and I'll check the status for you."
+      ]
+    },
+    {
+      "tag": "refund_policy",
+      "patterns": [
+        "refund policy",
+        "how do I get a refund",
+        "return policy",
+        "can I return this",
+        "money back",
+        "refund process",
+        "how to return",
+        "return item",
+        "refund request"
+      ],
+      "responses": [
+        "We offer a 30-day money-back guarantee. Items can be returned in original condition with receipt. Refunds are processed within 5-7 business days after we receive the return.",
+        "Our refund policy: Return within 30 days for a full refund. Items must be unused and in original packaging. Initiate a return from your account or contact us with your order number.",
+        "You can request a refund within 30 days of purchase. Visit our Returns page, enter your order number, and follow the steps. Refunds are issued to the original payment method."
+      ]
+    },
+    {
+      "tag": "technical_support",
+      "patterns": [
+        "technical support",
+        "product not working",
+        "having issues",
+        "bug",
+        "error",
+        "need help with",
+        "how do I use",
+        "troubleshooting",
+        "device problem",
+        "technical issue",
+        "defective product",
+        "product is defective",
+        "defective",
+        "broken product",
+        "product is broken",
+        "faulty product",
+        "product doesnt work",
+        "electronic product defective",
+        "item is defective",
+        "received defective",
+        "defective item",
+        "product faulty",
+        "does not work",
+        "stopped working"
+      ],
+      "responses": [
+        "I'm sorry to hear your product is defective. Our technical team can help. Please provide: 1) Product name/model, 2) Order number if you have it, 3) Description of the defect. We'll arrange a replacement or repair. You can also call 1-800-SUPPORT.",
+        "I'm sorry you received a defective product. Please share your order number and product details. We'll process a replacement or full refund under our warranty. Our support team will respond within 24 hours.",
+        "We're sorry about the defective product. Share your order number and a brief description of the issue. We offer replacements for defective items within 30 days. Contact us at 1-800-SUPPORT for immediate help."
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye",
+        "goodbye",
+        "see you",
+        "take care",
+        "have a good day",
+        "thanks bye",
+        "that's all"
+      ],
+      "responses": [
+        "Goodbye! Thank you for contacting us. Have a great day!",
+        "Thanks for reaching out! Take care and feel free to contact us anytime.",
+        "Bye! We're here whenever you need help. Have a wonderful day!"
+      ]
+    }
+  ]
+}
